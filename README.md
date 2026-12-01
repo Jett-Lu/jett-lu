@@ -17,10 +17,10 @@ Each day, a random public project from my GitHub is featured here.
 Refresh tomorrow to see something new.
 ```
 
-> **[seat-scout](https://github.com/Jett-Lu/seat-scout)**  
-Seat Scout is a Python-based course availability tracker that monitors CRN seat openings and automatically sends email alerts without requiring user accounts.
+> **[jett-magna-badminton-alert](https://github.com/Jett-Lu/jett-magna-badminton-alert)**  
+Jett’s Magna Badminton Alert is a simple browser extension that monitors newmarket perfectmind.com badminton class page and rings + notifies you whenever it’s no longer full.
 
-_Last updated: 2026-11-29 19:57 UTC_
+_Last updated: 2026-12-01 01:07 UTC_
 
 ---
 
