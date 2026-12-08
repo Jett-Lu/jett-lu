@@ -17,10 +17,10 @@ Each day, a random public project from my GitHub is featured here.
 Refresh tomorrow to see something new.
 ```
 
-> **[sentinel-ai](https://github.com/Jett-Lu/sentinel-ai)**  
-Modular AI chat platform with a React frontend, TypeScript backend, OpenRouter integration.
+> **[seat-scout](https://github.com/Jett-Lu/seat-scout)**  
+Seat Scout is a Python-based course availability tracker that monitors CRN seat openings and automatically sends email alerts without requiring user accounts.
 
-_Last updated: 2026-12-06 19:53 UTC_
+_Last updated: 2026-12-08 01:18 UTC_
 
 ---
 
