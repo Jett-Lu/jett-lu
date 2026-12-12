@@ -20,7 +20,7 @@ Refresh tomorrow to see something new.
 > **[speaklio](https://github.com/Jett-Lu/speaklio)**  
 speaklio, a voice-first AI productivity platform leveraging LLM intent extraction and automated CRUD workflows.
 
-_Last updated: 2026-12-11 05:19 UTC_
+_Last updated: 2026-12-12 05:09 UTC_
 
 ---
 
