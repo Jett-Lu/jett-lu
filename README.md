@@ -17,10 +17,10 @@ Each day, a random public project from my GitHub is featured here.
 Refresh tomorrow to see something new.
 ```
 
-> **[sentinel-ai](https://github.com/Jett-Lu/sentinel-ai)**  
-Modular AI chat platform with a React frontend, TypeScript backend, OpenRouter integration.
+> **[jett-magna-badminton-alert](https://github.com/Jett-Lu/jett-magna-badminton-alert)**  
+Jett’s Magna Badminton Alert is a simple browser extension that monitors newmarket perfectmind.com badminton class page and rings + notifies you whenever it’s no longer full.
 
-_Last updated: 2026-12-13 03:56 UTC_
+_Last updated: 2026-12-14 03:18 UTC_
 
 ---
 
